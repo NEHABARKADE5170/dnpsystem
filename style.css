@@ -3964,7 +3964,7 @@ body {
 
     display: inline-block;
 
-    font-size: clamp(1.5rem, 7vw, 2.5rem);
+    font-size: clamp(1.2rem, 4vw, 2.2rem);
 
     margin: 50px;
 
@@ -5288,14 +5288,17 @@ body {
     display: inline-block;
 
     margin-top: 15px;
+    padding: 8px 15px;
 
-    color: #070775;
+    color: #ffffff;
+    border-radius: 25px;
 
     font-family: "Jost", sans-serif;
 
     font-size: 14px;
 
     font-weight: 600;
+    background-color: #2c2f33;
 
     transition:
         color 0.3s ease,
@@ -6187,21 +6190,6 @@ body {
     grid-template-columns: 1fr;
   }
 }
-/* Slider */
-
-/* NOTE: this file previously had TWO full copies of the Industry 4.0 slider
-   CSS (.block/.slider/.slides/.slide/.slide-text/.slider-btn, all defined
-   twice with slightly different values). That duplication meant the second
-   copy silently overrode the first for every shared property, which is a
-   common cause of "the slider looks/behaves inconsistently" bugs. The
-   duplicate has been removed below -- only the dot-navigation styles are
-   kept here, since the remaining slider block (further down) never
-   defined those.
-*/
-
-/* ============================= */
-/* DOTS (used by the slider below) */
-/* ============================= */
 
 .slider-dots{
     position:absolute;
@@ -7440,7 +7428,7 @@ body {
 
 .project-card-section1 {
   padding: 60px 6vw;
-  background-image: linear-gradient(rgb(6, 1, 1), rgba(4, 4, 4, 0.842)), url('water filter.jpg');
+  background-image: linear-gradient(rgba(6, 1, 1, 0.329), rgba(4, 4, 4, 0.294)), url('water filter.jpg');
   display: flex;
   justify-content: center;
   font-family: 'Jost', sans-serif;
@@ -7489,6 +7477,50 @@ body {
   background-repeat: no-repeat;    
 }
 
+.project-card-section19 {
+  padding: 60px 6vw;
+  background-image: linear-gradient(rgba(7, 20, 32, 0.536), rgba(4, 4, 4, 0.574)), url('emptylabcomp.jpg');
+  display: flex;
+  justify-content: center;
+  font-family: 'Jost', sans-serif;
+  font-size: xx-large;
+
+
+  background-size: cover;          
+  background-position: center;    
+  background-repeat: no-repeat;    
+}
+
+
+/* 
+.project-card-section19 {
+
+  padding: 60px 6vw;
+
+  background-image: linear-gradient(rgba(7, 20, 32, 0.536), rgba(4, 4, 4, 0.574)), url('house.jpg');
+
+  display: flex;
+
+  justify-content: center;
+
+  font-family: 'Jost', sans-serif;
+
+  font-size: xx-large;
+
+
+
+
+
+  background-size: cover;          
+
+  background-position: center;    
+
+  background-repeat: no-repeat;    
+
+} */
+
+
+
 
 
 
@@ -7527,6 +7559,21 @@ body {
 
 
 
+.project-card-section17 {
+  padding: 60px 6vw;
+  background-image: linear-gradient(rgba(7, 20, 32, 0.536), rgba(4, 4, 4, 0.574)), url('poerplant.jpg');
+  display: flex;
+  justify-content: center;
+  font-family: 'Jost', sans-serif;
+  font-size: xx-large;
+  position: relative;
+
+  background-size: cover;          
+  background-position: center;    
+  background-attachment: fixed; 
+}
+
+
 .project-card-section7 {
   padding: 60px 6vw;
   background-image: linear-gradient(rgba(7, 20, 32, 0.536), rgba(4, 4, 4, 0.574)), url('tower.jpg');
@@ -7541,7 +7588,19 @@ body {
   background-attachment: fixed; 
 }
 
+.project-card-section18 {
+  padding: 60px 6vw;
+  background-image: linear-gradient(rgba(7, 20, 32, 0.536), rgba(4, 4, 4, 0.574)), url('tower.jpg');
+  display: flex;
+  justify-content: center;
+  font-family: 'Jost', sans-serif;
+  font-size: xx-large;
+  position: relative;
 
+  background-size: cover;          
+  background-position: center;    
+  background-attachment: fixed; 
+}
 
 
 .project-card-section9 {
@@ -7603,6 +7662,32 @@ body {
     backdrop-filter: blur(8px);
 }
 
+
+
+
+
+
+project-card18{
+
+
+       background: rgba(8, 49, 131, 0.278);
+
+    border: 1px solid rgba(34, 211, 238, 0.2);
+
+    border-radius: 16px;
+
+    padding: 40px 44px;
+
+    max-width: 900px;
+    width: 100%;
+
+    box-shadow: 0 0 30px rgba(34, 211, 238, 0.527);
+
+    box-sizing: border-box;
+
+    backdrop-filter: blur(8px);
+
+}
 
 /* ==============================
    PROJECT TITLE
@@ -10485,7 +10570,7 @@ body{
 
     margin: 0 0 12px;
 
-    color: #101953;
+    color: #383a41ba;
 
     font-family: 'Jost', sans-serif;
 
@@ -10527,7 +10612,7 @@ body{
 
     grid-template-columns: 1fr 1fr;
 
-    background: #101953;
+    background: #3f3f42;
 
     overflow: hidden;
 }
@@ -11089,6 +11174,8 @@ img {
     transition: all var(--smooth-transition);
     cursor: pointer;
     border: none;
+    text-decoration: none;
+    
 }
 
 .primary-btn {
@@ -12039,4 +12126,843 @@ img {
         font-size: 0.78rem;
     }
 }
-```
+
+
+
+
+
+/* =========================================
+   BOBBY CARD GRID
+========================================= */
+
+.bobby-card-grid {
+    width: 100%;
+    max-width: 1300px;
+
+    margin: 0 auto;
+    padding: 60px 20px;
+
+    box-sizing: border-box;
+
+    display: grid;
+
+    /* 4 CARDS IN ONE LINE */
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 30px;
+}
+
+
+/* =========================================
+   BOBBY CARD
+========================================= */
+
+.bobby-card {
+    width: 100%;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    border: 1px solid #e1e4ed;
+
+    box-shadow:
+        0 8px 25px rgba(16, 25, 83, 0.10);
+
+    display: flex;
+
+    flex-direction: column;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* =========================================
+   CARD HOVER
+========================================= */
+
+.bobby-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 15px 35px rgba(16, 25, 83, 0.18);
+}
+
+
+/* =========================================
+   CARD IMAGE
+========================================= */
+
+.bobby-card-image {
+    width: 100%;
+
+    height: 215px;
+
+    overflow: hidden;
+}
+
+
+.bobby-card-image img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+
+.bobby-card:hover .bobby-card-image img {
+    transform: scale(1.05);
+}
+
+
+/* =========================================
+   CARD BODY
+========================================= */
+
+.bobby-card-body {
+    padding: 24px 20px 25px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    flex: 1;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   CARD TITLE
+========================================= */
+
+.bobby-card-body h3 {
+    margin: 0 0 12px;
+
+    color: #070775;
+
+    font-family: "Jost", sans-serif;
+
+    font-size: 1.15rem;
+
+    font-weight: 600;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================
+   CARD DESCRIPTION
+========================================= */
+
+.bobby-card-body p {
+    margin: 0;
+
+    color: #555555;
+
+    font-family: "Jost", sans-serif;
+
+    font-size: 0.92rem;
+
+    line-height: 1.65;
+}
+
+
+/* =========================================
+   LEARN MORE
+========================================= */
+
+.bobby-card-link {
+    display: inline-block;
+
+    margin-top: auto;
+    padding-top: 25px;
+
+    color: #070775;
+
+    font-family: "Jost", sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+.bobby-card-link:hover {
+    color: #22a6c3;
+
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .bobby-card-grid {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 25px;
+
+        padding: 50px 25px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .bobby-card-grid {
+        grid-template-columns: 1fr;
+
+        gap: 22px;
+
+        padding: 40px 20px;
+    }
+
+
+    .bobby-card-image {
+        height: 210px;
+    }
+
+
+    .bobby-card-body {
+        padding: 22px 20px 25px;
+    }
+
+
+    .bobby-card-body h3 {
+        font-size: 1.1rem;
+    }
+
+
+    .bobby-card-body p {
+        font-size: 0.9rem;
+    }
+
+}
+
+
+
+
+
+/* =========================================
+   AUTOMATION CONSULTING HEADING
+========================================= */
+
+.automation-heading {
+    width: 100%;
+    padding: 60px 20px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    background: #ffffff;
+}
+
+.automation-heading h1 {    
+    margin: 0;
+
+    color: #070775;
+
+    font-family: "Schedule", sans-serif;
+
+    font-size: clamp(2rem, 5vw, 3.5rem);
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    line-height: 1.2;
+}
+
+
+/* Underline */
+
+.automation-heading h1::after {
+    content: "";
+
+    display: block;
+
+    width: 70px;
+    height: 4px;
+
+    margin: 15px auto 0;
+
+    background: #22d3ee;
+
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .automation-heading {
+        padding: 45px 15px;
+    }
+
+    .automation-heading h1 {
+        font-size: 2rem;
+    }
+
+    .automation-heading h1::after {
+        width: 55px;
+        height: 3px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Main Section */
+.system-integration {
+    width: 100%;
+    padding: 70px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+/* Dashboard Image Container */
+.integration-image {
+    width: 100%;
+    max-width: 1400px;
+    min-height: 550px;
+
+    background-image: url("pie.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 20px;
+
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+}
+
+/* ========================================
+   VIKING IMAGE SECTION
+======================================== */
+
+.viking {
+    position: relative;
+    width: 100%;
+    max-width: 1400px;
+    min-height: 550px;
+
+    margin: 0 auto;
+
+    border-radius: 20px;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+}
+
+
+/* ========================================
+   IMAGE
+======================================== */
+
+.viking > img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    z-index: 1;
+}
+
+
+/* ========================================
+   DARK IMAGE OVERLAY
+======================================== */
+
+.viking::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    z-index: 2;
+}
+
+
+/* ========================================
+   CENTER CONTENT BOX
+======================================== */
+
+.viking-content {
+    position: relative;
+    z-index: 3;
+
+    width: 600px;
+    max-width: 80%;
+
+    padding: 35px 45px;
+
+    text-align: center;
+
+    background: rgb(239, 239, 245);
+
+    border-radius: 18px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.20);
+
+    box-sizing: border-box;
+}
+
+
+/* ========================================
+   HEADING
+======================================== */
+
+.viking-content h2 {
+    margin: 0 0 18px;
+
+    font-size: 32px;
+    line-height: 1.2;
+
+    font-weight: 700;
+
+    color: #222;
+}
+
+
+/* ========================================
+   PARAGRAPH
+======================================== */
+
+.viking-content p {
+    margin: 0;
+
+    font-size: 16px;
+    line-height: 1.7;
+
+    color: #555;
+}
+
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+
+    .viking {
+        min-height: 500px;
+    }
+
+    .viking-content {
+        width: 550px;
+        max-width: 85%;
+
+        padding: 30px;
+    }
+
+    .viking-content h2 {
+        font-size: 27px;
+    }
+
+    .viking-content p {
+        font-size: 15px;
+    }
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .viking {
+        min-height: 500px;
+
+        border-radius: 15px;
+    }
+
+    .viking > img {
+        object-position: center;
+    }
+
+    .viking-content {
+        width: 90%;
+        max-width: 90%;
+
+        padding: 25px 20px;
+
+        border-radius: 14px;
+    }
+
+    .viking-content h2 {
+        font-size: 22px;
+    }
+
+    .viking-content p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Dark/blur overlay */
+.integration-image::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    z-index: 1;
+}
+
+/* Center Content */
+.integration-content {
+    position: relative;
+    z-index: 2;
+
+    width: 600px;
+    max-width: 80%;
+
+    padding: 35px 45px;
+
+    text-align: center;
+
+    background: rgb(239, 239, 245);
+
+    border-radius: 18px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+
+    box-sizing: border-box;
+}
+
+/* Heading */
+.integration-content h2 {
+    margin: 0 0 18px;
+
+    font-size: 32px;
+    line-height: 1.2;
+
+    font-weight: 700;
+
+    color: #222;
+}
+
+/* Paragraph */
+.integration-content p {
+    margin: 0;
+
+    font-size: 16px;
+    line-height: 1.7;
+
+    color: #555;
+}
+
+
+/* ========================= */
+/* Tablet */
+/* ========================= */
+
+@media (max-width: 900px) {
+
+    .integration-image {
+        min-height: 500px;
+    }
+
+    .integration-content {
+        width: 550px;
+        padding: 30px;
+    }
+
+    .integration-content h2 {
+        font-size: 27px;
+    }
+
+    .integration-content p {
+        font-size: 15px;
+    }
+}
+
+
+/* ========================= */
+/* Mobile */
+/* ========================= */
+
+@media (max-width: 600px) {
+
+    .system-integration {
+        padding: 40px 15px;
+    }
+
+    .integration-image {
+        min-height: 500px;
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .integration-content {
+        max-width: 90%;
+        padding: 25px 20px;
+    }
+
+    .integration-content h2 {
+        font-size: 22px;
+    }
+
+    .integration-content p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+}
+
+
+
+
+
+
+
+
+/* ============================= */
+/* MOANA INTEGRATION SECTION */
+/* ============================= */
+
+.moana-ocean {
+    width: 100%;
+    padding: 70px 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-sizing: border-box;
+}
+
+
+/* Main image wrapper */
+
+.moana-voyage {
+    width: 100%;
+    max-width: 1400px;
+    min-height: 550px;
+
+    position: relative;
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+}
+
+
+/* Image is added from HTML */
+
+.moana-horizon {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    z-index: 0;
+}
+
+
+/* Dark overlay */
+
+.moana-voyage::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    z-index: 1;
+}
+
+
+/* Center content */
+
+.moana-heart {
+    position: relative;
+
+    z-index: 2;
+
+    width: 600px;
+    max-width: 80%;
+
+    padding: 35px 45px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.92);
+
+    border-radius: 18px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Heading */
+
+.moana-heart h2 {
+    margin: 0 0 18px;
+
+    font-size: 32px;
+    line-height: 1.2;
+
+    font-weight: 700;
+
+    color: #222;
+}
+
+
+/* Paragraph */
+
+.moana-heart p {
+    margin: 0;
+
+    font-size: 16px;
+    line-height: 1.7;
+
+    color: #555;
+}
+
+
+/* ============================= */
+/* TABLET */
+/* ============================= */
+
+@media (max-width: 900px) {
+
+    .moana-voyage {
+        min-height: 500px;
+    }
+
+    .moana-heart {
+        width: 550px;
+        padding: 30px;
+    }
+
+    .moana-heart h2 {
+        font-size: 27px;
+    }
+
+    .moana-heart p {
+        font-size: 15px;
+    }
+}
+
+
+/* ============================= */
+/* MOBILE */
+/* ============================= */
+
+@media (max-width: 600px) {
+
+    .moana-ocean {
+        padding: 40px 15px;
+    }
+
+    .moana-voyage {
+        min-height: 500px;
+    }
+
+    .moana-heart {
+        width: auto;
+        max-width: 90%;
+
+        padding: 25px 20px;
+    }
+
+    .moana-heart h2 {
+        font-size: 22px;
+    }
+
+    .moana-heart p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+}
