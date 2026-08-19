@@ -1,26 +1,39 @@
 /* =========================================================
    MOBILE NAVIGATION + DROPDOWN
 ========================================================= */
+
 $(document).ready(function () {
 
     $(".menu-toggle").click(function (e) {
+
         e.stopPropagation();
+
         $(".main_nav").toggleClass("active");
+
     });
+
 
     $(document).click(function () {
+
         $(".main_nav").removeClass("active");
+
     });
+
 
     $(".main_nav").click(function (e) {
+
         e.stopPropagation();
+
     });
 
+
     $(".dropdown-btn").click(function (e) {
+
         if (window.innerWidth <= 992) {
             e.preventDefault();
             $(this).parent(".dropdown").toggleClass("active");
         }
+
     });
 
 });
@@ -554,16 +567,34 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 /* =========================================================
-   ACTIVE NAV LINK (highlight current page)
+   ACTIVE NAV LINK (highlight current page + parent dropdown)
 ========================================================= */
 
 $(document).ready(function () {
-  const currentPath = window.location.pathname.split("/").pop() || "index.html";
 
-  $(".main_nav ul li a").each(function () {
-    const linkPath = $(this).attr("href").trim().split("/").pop();
-    if (linkPath === currentPath) {
-      $(this).addClass("active");
-    }
-  });
+    const currentPath = window.location.pathname.split("/").pop() || "index.html";
+
+    $(".main_nav ul li a").each(function () {
+
+        const linkPath = $(this).attr("href").trim().split("/").pop();
+
+        if (linkPath === currentPath) {
+
+            $(this).addClass("active");
+
+            const dropdownParent = $(this).closest(".dropdown");
+
+            if (dropdownParent.length) {
+                dropdownParent.find(".dropdown-btn").addClass("active");
+            }
+
+        }
+
+    });
+
+});
+
+
+document.addEventListener('DOMContentLoaded', function () {
+    lucide.createIcons();
 });
