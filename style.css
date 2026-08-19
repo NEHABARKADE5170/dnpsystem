@@ -6629,7 +6629,7 @@ body {
 
     justify-content: center;
 
-    padding: 12px 22px;
+    padding: 10px 20px;
 
     min-height: 44px;
 
@@ -6641,11 +6641,11 @@ body {
 
     background: #f5f6fb;
 
-    color: #1499ae;
+    color: #2d3334;
 
-    font-size: 0.95rem;
+    font-size: 0.99rem;
 
-    font-weight: 500;
+    font-weight: 600;
 
     transition:
         transform 0.3s ease,
@@ -6744,14 +6744,14 @@ body {
 }
 
 
-/* LEFT TEXT */
 
-.commission-text {
+
+.report {
     flex: 1;
     max-width: 600px;
 }
 .commission-text h1 {
-    color: #101953 !important;
+    color: #101953;
     font-family: 'Jost', sans-serif !important;
     font-size: 1.35rem !important;
     font-weight: 500 !important;
@@ -6761,7 +6761,6 @@ body {
 }
 
 
-/* IMAGE */
 
 .commission-img {
     width: 48%;
@@ -6781,17 +6780,11 @@ body {
 }
 
 
-/* IMAGE HOVER */
 
 .commission-img:hover {
     transform: scale(1.02);
 }
-/* =========================================
-   SCADA SECTION HEADING
-========================================= */
-/* =========================================
-   SCADA FULL WIDTH SECTION
-========================================= */
+
 
 .commission-container {
     width: 100%;
@@ -6802,7 +6795,6 @@ body {
 }
 
 
-/* SCADA HEADING */
 
 .commission-container h1 {
     margin: 0 0 40px;
@@ -6821,7 +6813,7 @@ body {
 }
 
 
-/* Underline */
+
 
 .commission-container h1::after {
     content: "";
@@ -6839,7 +6831,7 @@ body {
 }
 
 
-/* Tablet */
+
 
 @media (max-width: 768px) {
 
@@ -6855,7 +6847,7 @@ body {
 }
 
 
-/* Mobile */
+
 
 @media (max-width: 500px) {
 
@@ -6874,9 +6866,6 @@ body {
 
 }
 
-/* =========================================
-   TABLET
-========================================= */
 
 @media (max-width: 900px) {
 
@@ -6897,10 +6886,6 @@ body {
 
 }
 
-
-/* =========================================
-   MOBILE
-========================================= */
 
 @media (max-width: 650px) {
 
@@ -6932,22 +6917,25 @@ body {
     }
 
 }
+
 /* =========================================
-   REPORTS SECTION
+   SCADA SECTION
 ========================================= */
 
-.report {
+.scada-section {
     width: 100%;
     max-width: 1200px;
     margin: 0 auto;
-    /* padding: 70px 5% 30px; */
     box-sizing: border-box;
     text-align: center;
 }
 
-/* Reports Heading */
 
-.report h1 {
+/* =========================================
+   SCADA HEADING
+========================================= */
+
+.scada-section h1 {
     margin: 0 0 35px;
 
     color: #101953;
@@ -6961,9 +6949,12 @@ body {
     line-height: 1.2;
 }
 
-/* Underline */
 
-.report h1::after {
+/* =========================================
+   HEADING UNDERLINE
+========================================= */
+
+.scada-section h1::after {
     content: "";
 
     display: block;
@@ -6979,18 +6970,31 @@ body {
 }
 
 
-/* Reports Description */
+/* =========================================
+   SCADA CONTENT
+========================================= */
 
-.report .commission-text {
+.scada-content {
+    width: 100%;
+}
+
+
+/* =========================================
+   SCADA DESCRIPTION
+========================================= */
+
+.scada-description {
     max-width: 900px;
 
     margin: 0 auto;
 }
 
 
-/* Description Text */
+/* =========================================
+   DESCRIPTION TEXT
+========================================= */
 
-.report .commission-text h2 {
+.scada-description h2 {
     margin: 0;
 
     color: #444444;
@@ -7007,9 +7011,11 @@ body {
 }
 
 
-/* Reports Image */
+/* =========================================
+   SCADA IMAGE
+========================================= */
 
-.report + .commission-img {
+.scada-image {
     display: block;
 
     width: min(900px, 90%);
@@ -7027,7 +7033,10 @@ body {
     transition: transform 0.3s ease;
 }
 
-.report + .commission-img:hover {
+
+/* IMAGE HOVER */
+
+.scada-image:hover {
     transform: scale(1.02);
 }
 
@@ -7038,17 +7047,18 @@ body {
 
 @media (max-width: 768px) {
 
-    .report {
+    .scada-section {
         padding: 60px 5% 25px;
     }
 
-    .report .commission-text h2 {
+    .scada-description h2 {
         font-size: 1rem;
         line-height: 1.7;
     }
 
-    .report + .commission-img {
+    .scada-image {
         height: 320px;
+
         margin-bottom: 60px;
     }
 
@@ -7061,32 +7071,174 @@ body {
 
 @media (max-width: 500px) {
 
-    .report {
+    .scada-section {
         padding: 50px 20px 20px;
     }
 
-    .report h1 {
+    .scada-section h1 {
         font-size: 1.8rem;
     }
 
-    .report h1::after {
+    .scada-section h1::after {
         width: 55px;
         height: 3px;
     }
 
-    .report .commission-text h2 {
+    .scada-description h2 {
         font-size: 0.95rem;
         line-height: 1.7;
     }
 
-    .report + .commission-img {
+    .scada-image {
         width: 90%;
+
         height: 250px;
+
         margin-top: 15px;
+
         margin-bottom: 50px;
     }
 
 }
+
+
+/* =========================================
+   REPORTS SECTION
+========================================= */
+
+.reports-section {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+
+/* =========================================
+   REPORTS HEADING
+========================================= */
+
+.reports-section h1 {
+    margin: 0 0 35px;
+
+    color: #101953;
+
+    font-family: 'Jost', sans-serif;
+
+    font-size: clamp(2rem, 4vw, 3rem);
+
+    font-weight: 600;
+
+    line-height: 1.2;
+}
+
+
+/* =========================================
+   HEADING UNDERLINE
+========================================= */
+
+.reports-section h1::after {
+    content: "";
+
+    display: block;
+
+    width: 70px;
+    height: 4px;
+
+    margin: 15px auto 0;
+
+    background: #101953;
+
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   REPORTS DESCRIPTION
+========================================= */
+
+.reports-description {
+    max-width: 900px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   DESCRIPTION TEXT
+========================================= */
+
+.reports-description h2 {
+    margin: 0;
+
+    color: #444444;
+
+    font-family: 'Jost', sans-serif;
+
+    font-size: 1.55rem;
+
+    font-weight: 400;
+
+    line-height: 1.8;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 768px) {
+
+    .reports-section {
+        padding: 60px 5% 25px;
+    }
+
+    .reports-description h2 {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 500px) {
+
+    .reports-section {
+        padding: 50px 20px 20px;
+    }
+
+    .reports-section h1 {
+        font-size: 1.8rem;
+    }
+
+    .reports-section h1::after {
+        width: 55px;
+        height: 3px;
+    }
+
+    .reports-description h2 {
+        font-size: 0.95rem;
+        line-height: 1.7;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
 
 
 /* =========================================
@@ -10338,8 +10490,8 @@ body{
 }
 
 .process-arrow{
-    font-size:32px;
-    color:#070775;
+    font-size:92px;
+    color:#4c4545ab;
     font-weight:bold;
 }
 
@@ -12510,6 +12662,450 @@ img {
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
 }
 
+/* =========================================
+   IoT SCADA SECTION
+========================================= */
+
+.iot-scada-section {
+    position: relative;
+
+    width: 100%;
+    max-width: 1400px;
+
+    min-height: 550px;
+
+    margin: 60px auto;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   BACKGROUND IMAGE
+========================================= */
+
+.iot-scada-image {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    z-index: 1;
+}
+
+
+/* =========================================
+   IMAGE MASK / OVERLAY
+========================================= */
+
+.iot-scada-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(255, 255, 255, 0.35);
+
+    z-index: 2;
+}
+
+/* =========================================
+   SEAMLESS SYSTEM INTEGRATION
+========================================= */
+
+.seamless-integration {
+    width: 100%;
+    margin: 60px auto;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   IMAGE CONTAINER
+========================================= */
+
+.seamless-integration-image {
+    position: relative;
+
+    width: 100%;
+    max-width: 1400px;
+
+    min-height: 550px;
+
+    margin: 0 auto;
+
+    background-image: url("historiancomp2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+}
+
+
+/* =========================================
+   IMAGE MASK
+========================================= */
+
+.seamless-integration-overlay {
+    position: absolute;
+
+    inset: 0;
+    color: #ffffff;
+
+  background: rgba(16, 25, 83, 0.72);
+    z-index: 1;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.seamless-integration-content {
+    position: relative;
+
+    z-index: 2;
+
+    width: 90%;
+    max-width: 850px;
+
+    padding: 50px 40px;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.seamless-integration-content h2 {
+    margin: 0 0 25px;
+
+    color: #101953;
+
+    font-family: 'Jost', sans-serif;
+
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    color: #ffffff;
+
+    font-weight: 600;
+
+    line-height: 1.2;
+}
+
+
+/* =========================================
+   HEADING UNDERLINE
+========================================= */
+
+.seamless-integration-content h2::after {
+    content: "";
+
+    display: block;
+
+    width: 70px;
+    color: #ffffff;
+    height: 4px;
+
+    margin: 15px auto 0;
+
+    background: #101953;
+
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.seamless-integration-content p {
+    max-width: 800px;
+
+    margin: 25px auto 0;
+    color: red;
+
+    color: #333333;
+
+    font-family: 'Jost', sans-serif;
+
+    font-size: 1.25rem;
+
+    font-weight: 400;
+
+    line-height: 1.8;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 768px) {
+
+    .seamless-integration {
+        margin: 40px auto;
+    }
+
+    .seamless-integration-image {
+        min-height: 500px;
+
+        border-radius: 15px;
+    }
+
+    .seamless-integration-content {
+        width: 90%;
+
+        padding: 35px 25px;
+    }
+
+    .seamless-integration-content h2 {
+        font-size: 2rem;
+    }
+
+    .seamless-integration-content p {
+        font-size: 1rem;
+
+        line-height: 1.7;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 500px) {
+
+    .seamless-integration {
+        margin: 30px auto;
+    }
+
+    .seamless-integration-image {
+        min-height: 520px;
+
+        border-radius: 12px;
+    }
+
+    .seamless-integration-overlay {
+        background: rgba(255, 255, 255, 0.55);
+    }
+
+    .seamless-integration-content {
+        width: 90%;
+
+        padding: 25px 15px;
+    }
+
+    .seamless-integration-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .seamless-integration-content h2::after {
+        width: 55px;
+        height: 3px;
+    }
+
+    .seamless-integration-content p {
+        font-size: 0.95rem;
+
+        line-height: 1.7;
+    }
+
+}
+
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.iot-scada-content {
+    position: relative;
+
+    z-index: 3;
+
+    width: 90%;
+    max-width: 850px;
+
+    text-align: center;
+
+    padding: 50px 40px;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.iot-scada-content h2 {
+    margin: 0 0 25px;
+
+    color: #101953;
+
+    font-family: 'Jost', sans-serif;
+
+    font-size: clamp(2rem, 4vw, 3.2rem);
+
+    font-weight: 600;
+
+    line-height: 1.2;
+}
+
+
+/* =========================================
+   HEADING UNDERLINE
+========================================= */
+
+.iot-scada-content h2::after {
+    content: "";
+
+    display: block;
+
+    width: 70px;
+    height: 4px;
+
+    margin: 15px auto 0;
+
+    background: #101953;
+
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.iot-scada-content p {
+    margin: 25px auto 0;
+
+    color: #333333;
+
+    font-family: 'Jost', sans-serif;
+
+    font-size: 1.25rem;
+
+    font-weight: 400;
+
+    line-height: 1.8;
+
+    max-width: 800px;
+}
+
+
+/* =========================================
+   HOVER EFFECT
+========================================= */
+
+.iot-scada-section:hover .iot-scada-image {
+    transform: scale(1.03);
+}
+
+.iot-scada-image {
+    transition: transform 0.5s ease;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 768px) {
+
+    .iot-scada-section {
+        min-height: 500px;
+
+        margin: 40px auto;
+
+        border-radius: 15px;
+    }
+
+    .iot-scada-content {
+        width: 90%;
+
+        padding: 35px 25px;
+    }
+
+    .iot-scada-content h2 {
+        font-size: 2rem;
+    }
+
+    .iot-scada-content p {
+        font-size: 1rem;
+
+        line-height: 1.7;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 500px) {
+
+    .iot-scada-section {
+        min-height: 520px;
+
+        margin: 30px auto;
+
+        border-radius: 12px;
+    }
+
+    .iot-scada-overlay {
+        background: rgba(255, 255, 255, 0.55);
+    }
+
+    .iot-scada-content {
+        width: 90%;
+
+        padding: 25px 15px;
+    }
+
+    .iot-scada-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .iot-scada-content h2::after {
+        width: 55px;
+        height: 3px;
+    }
+
+    .iot-scada-content p {
+        font-size: 0.95rem;
+
+        line-height: 1.7;
+    }
+
+}
+
 
 /* ========================================
    IMAGE
@@ -12539,7 +13135,7 @@ img {
     position: absolute;
     inset: 0;
 
-    background: rgba(0, 0, 0, 0.45);
+    background: lightgrey;
 
     z-index: 2;
 }
@@ -12560,13 +13156,13 @@ img {
 
     text-align: center;
 
-    background: rgb(239, 239, 245);
+    background:linear-gradient(grey);
 
     border-radius: 18px;
 
     box-shadow: 0 10px 35px rgba(0, 0, 0, 0.20);
 
-    box-sizing: border-box;
+    box-sizing: border-box; 
 }
 
 
@@ -12966,3 +13562,23 @@ img {
         line-height: 1.5;
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
