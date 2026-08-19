@@ -56,7 +56,14 @@
     height: auto;
 }
 
+.main_nav ul li a.active {
+    color: #06c9ff;
+}
 
+
+.main_nav ul li a.active::after {
+    width: 100%;
+}   
 /* =========================================
    NAVIGATION
 ========================================= */
@@ -622,6 +629,7 @@
 
     .main_nav.active {
         right: 0;
+         color: #ff6b35;
     }
 
 
@@ -1376,8 +1384,13 @@
     }
 
 }
+.main_nav .dropdown .content a.active {
+    color: #06c9ff !important;
+}
 
-
+.main_nav .dropdown-btn.active {
+    color: #06c9ff !important;
+}
 /* =============================
    HERO / BANNER
 ============================= */
@@ -10157,6 +10170,7 @@ height:45px;
 .nav-container .nav-item.active .nav-label::after {
   opacity: 1;
   transform: scaleX(1);
+  color: #003a99;
 }
 
 /* Responsive Behavior */
@@ -11417,7 +11431,7 @@ img {
 
 .menu-link:hover,
 .menu-link.active-page {
-    color: var(--brand-blue);
+    color:red;
 }
 
 .contact-highlight {

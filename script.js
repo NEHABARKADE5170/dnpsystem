@@ -1,40 +1,26 @@
 /* =========================================================
    MOBILE NAVIGATION + DROPDOWN
 ========================================================= */
-
 $(document).ready(function () {
 
     $(".menu-toggle").click(function (e) {
-
         e.stopPropagation();
-
         $(".main_nav").toggleClass("active");
-
     });
-
 
     $(document).click(function () {
-
         $(".main_nav").removeClass("active");
-
     });
-
 
     $(".main_nav").click(function (e) {
-
         e.stopPropagation();
-
     });
 
-
     $(".dropdown-btn").click(function (e) {
-
-        e.preventDefault();
-
-        $(this)
-            .parent(".dropdown")
-            .toggleClass("active");
-
+        if (window.innerWidth <= 992) {
+            e.preventDefault();
+            $(this).parent(".dropdown").toggleClass("active");
+        }
     });
 
 });
@@ -394,16 +380,6 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 
-
-
-
-
-
-
-
-
-
-
 document.addEventListener("DOMContentLoaded", function () {
     
     // Header & Navigation Elements
@@ -462,28 +438,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 });
 
-
-
-   
-
-const menuToggle = document.getElementById("menuToggle");
-const mainNav = document.getElementById("mainNav");
-
-menuToggle.addEventListener("click", function () {
-
-    mainNav.classList.toggle("active");
-
-});
-
-
-
-
-const menuToggle = document.getElementById("menuToggle");
-const mainNav = document.getElementById("mainNav");
-
-menuToggle.addEventListener("click", function () {
-    mainNav.classList.toggle("active");
-});
 
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -596,4 +550,20 @@ document.addEventListener("DOMContentLoaded", function () {
 
     spideyGoTo(0);
 
+});
+
+
+/* =========================================================
+   ACTIVE NAV LINK (highlight current page)
+========================================================= */
+
+$(document).ready(function () {
+  const currentPath = window.location.pathname.split("/").pop() || "index.html";
+
+  $(".main_nav ul li a").each(function () {
+    const linkPath = $(this).attr("href").trim().split("/").pop();
+    if (linkPath === currentPath) {
+      $(this).addClass("active");
+    }
+  });
 });
