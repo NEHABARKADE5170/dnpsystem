@@ -675,7 +675,16 @@
         display: none;
     }
 
+.main_nav a.active::after,
+.main_nav .dropdown-btn.active::after {
+    width: 100%;
+}
 
+@media (max-width: 992px) {
+    .main_nav a::after {
+        display: none;
+    }
+}
     /* Mobile dropdown */
 
     .dropdown .content {

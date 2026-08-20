@@ -313,7 +313,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         item.addEventListener("click", function (e) {
 
-            e.preventDefault();
+            // e.preventDefault();
 
 
             navItems.forEach(function (el) {
